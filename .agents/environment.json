@@ -1,0 +1,3 @@
+{
+  "install": "bash ./setup-global-skills.sh"
+}
